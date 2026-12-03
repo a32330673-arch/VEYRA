@@ -11,6 +11,11 @@
     "android": {
       "package": "com.ahmednoaman.mudeermahfazati",
       "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "Fbc8b32f-5415-4dc4-b507-2e1244bf7946"
+      }
     }
   }
 }
