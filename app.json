@@ -2,6 +2,7 @@
   "expo": {
     "name": "مدير محفظتي",
     "slug": "mudeer-mahfazati",
+    "owner": "ahmedn0amans-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
