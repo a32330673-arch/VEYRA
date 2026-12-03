@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "مدير محفظتي",
+    "slug": "mudeer-mahfazati",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.ahmednoaman.mudeermahfazati",
+      "versionCode": 1
+    }
+  }
+}
